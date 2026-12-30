@@ -6,6 +6,8 @@ compatibility_date = "2026-11-10"
 compatibility_flags = ["nodejs_compat"]
 upload_source_maps = true
 workers_dev = true
+# Keep variables/secrets added in the Cloudflare dashboard across deploys.
+keep_vars = true
 
 [placement]
 mode = "smart"
